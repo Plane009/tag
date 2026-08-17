@@ -1,6 +1,6 @@
 # TAG 官网：TAG 机场最新地址与套餐价格
 
-TAG 官网入口：[点击进入 TAG 官网](https://569078.dedicated-afflink.com/#/auth/3zkT2XkL)
+TAG 官网入口：[点击进入 TAG 官网](https://aff.kitdude.com/tag)
 
 TAG 是采用 Shadowsocks 协议的全球线路机场，提供 330+ 条加速线路，覆盖 100+ 个国家和地区。套餐包含流媒体和 AI 工具解锁，个人套餐最多支持 5–10 台设备，另有 30 台设备的团队套餐和私人节点定制服务。
 
@@ -66,7 +66,7 @@ TAG 提供私人节点定制服务，可选择一个地区的多地 BGP 跨境�
 
 ### TAG 官网地址是什么？
 
-TAG 官网入口为：[点击进入 TAG 官网](https://569078.dedicated-afflink.com/#/auth/3zkT2XkL)。
+TAG 官网入口为：[点击进入 TAG 官网](https://aff.kitdude.com/tag)。
 
 ### TAG 使用什么协议？
 
@@ -90,4 +90,4 @@ Bronze、Silver 和 Gold 支持 10 台设备，Special 支持 5 台，Team 支�
 
 ## 进入 TAG 官网
 
-[点击进入 TAG 官网，比较个人与团队套餐](https://569078.dedicated-afflink.com/#/auth/3zkT2XkL)
+[点击进入 TAG 官网，比较个人与团队套餐](https://aff.kitdude.com/tag)
